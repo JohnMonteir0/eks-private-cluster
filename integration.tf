@@ -19,7 +19,7 @@ resource "aws_apigatewayv2_vpc_link" "eks" {
 resource "aws_apigatewayv2_integration" "eks" {
   api_id = aws_apigatewayv2_api.main.id
 
-  integration_uri = "arn:aws:elasticloadbalancing:sa-east-1:107363237542:listener/net/ab2c2756ff8b04cdda045cd8d20d1860/5e03239a381196c9/c7f328052faae58f" # NLB Listener ARNURL
+  integration_uri = "arn:aws:elasticloadbalancing:sa-east-1:107363237542:listener/net/ab2c2756ff8b04cdda045cd8d20d1860/5e03239a381196c9/c7f328052faae58f" # NLB Listener ARN
   integration_type = "HTTP_PROXY"
   integration_method = "ANY"
   connection_type = "VPC_LINK"
