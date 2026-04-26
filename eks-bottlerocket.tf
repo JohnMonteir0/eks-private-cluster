@@ -6,7 +6,8 @@ module "eks_bottlerocket" {
   kubernetes_version                       = "1.35"
   create_kms_key                           = "false"
   encryption_config                        = null
-  endpoint_public_access                   = "true"
+  endpoint_private_access                  = true
+  endpoint_public_access                   = false
   enable_cluster_creator_admin_permissions = true
   authentication_mode                      = "API_AND_CONFIG_MAP"
 
